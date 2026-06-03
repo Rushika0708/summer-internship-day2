@@ -1,0 +1,16 @@
+class Bank{
+    constructor(balance){
+        this.balance = balance;
+    }
+    withdraw(amount){
+        if(this.balance<2000){
+            console.log("Error: Minimum balance should be 2000");
+        }else{
+            this.balance = this.balance - amount;
+            console.log("Remaining Balance =" + this.balance);
+        }
+    }
+}
+let acc = new Bank(5000);
+acc.withdraw(2000);
+acc.withdraw(1500);
